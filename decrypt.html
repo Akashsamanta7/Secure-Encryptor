@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decrypt Text | Secure Encryptor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔓 Decrypt Text</h1>
+            <a href="index.html" class="back-btn">← Back</a>
+        </header>
+        
+        <div class="operation-container">
+            <div class="input-section">
+                <label for="encryptedText">Enter code to decrypt:</label>
+                <textarea id="encryptedText" placeholder="Paste your encrypted code here..."></textarea>
+                
+                <label for="encryptionType">Select encryption type used:</label>
+                <select id="encryptionType">
+                    <option value="A">Type A </option>
+                    <option value="B">Type B </option>
+                    <option value="C">Type C </option>
+                    <option value="D">Type D </option>
+                    <option value="E">Type E </option>
+                </select>
+                
+                <button onclick="decrypt()" class="action-btn">Decrypt</button>
+            </div>
+            
+            <div class="output-section">
+                <label for="plainText">Decrypted Result:</label>
+                <textarea id="plainText" readonly></textarea>
+                <button onclick="copyResult()" class="action-btn">Copy Result</button>
+                <p id="copyStatus"></p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="decrypt.js"></script>
+</body>
+</html>

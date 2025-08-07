@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encrypt Text | Secure Encryptor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔒 Encrypt Text</h1>
+            <a href="index.html" class="back-btn">← Back</a>
+        </header>
+        
+        <div class="operation-container">
+            <div class="input-section">
+                <label for="plainText">Enter text to encrypt:</label>
+                <textarea id="plainText" placeholder="Type your message here..."></textarea>
+                
+                <label for="encryptionType">Select encryption type:</label>
+                <select id="encryptionType">
+                    <option value="A">Type A </option>
+                    <option value="B">Type B </option>
+                    <option value="C">Type C </option>
+                    <option value="D">Type D </option>
+                    <option value="E">Type E </option>
+                </select>
+                
+                <button onclick="encrypt()" class="action-btn">Encrypt</button>
+            </div>
+            
+            <div class="output-section">
+                <label for="encryptedText">Encrypted Result:</label>
+                <textarea id="encryptedText" readonly></textarea>
+                <button onclick="copyResult()" class="action-btn">Copy Result</button>
+                <p id="copyStatus"></p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="encrypt.js"></script>
+</body>
+</html>
